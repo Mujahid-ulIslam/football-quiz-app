@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+    <div id="start-screen">
+
+        <img
+            src="images/football-hero.png"
+            alt="Football Quiz"
+            class="hero-image"
+        >
+
+        <h1>Football Quiz ⚽</h1>
+
+        <p class="quiz-description">
+            Test your football knowledge and see how many questions
+            you can answer before the timer runs out.
+        </p>
+
+        <div class="quiz-info">
+
+            <div class="info-card">
+                <h3>15</h3>
+                <p>Questions</p>
+            </div>
+
+            <div class="info-card">
+                <h3>15s</h3>
+                <p>Per Question</p>
+            </div>
+
+            <div class="info-card">
+                <h3>🏆</h3>
+                <p>Score Tracking</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <button id="startBtn">
+        Start Quiz
+    </button>
+
+    <div id="quiz-screen">
+
+        <p id="score-display">Score: 0</p>
+
+        <p id="question-number"></p>
+
+        <p id="timer">⏱️ 15</p>
+
+        <h2 id="question">
+            Question will appear here
+        </h2>
+
+        <div id="answers">
+
+            <button class="answer-btn">Answer 1</button>
+            <button class="answer-btn">Answer 2</button>
+            <button class="answer-btn">Answer 3</button>
+            <button class="answer-btn">Answer 4</button>
+
+        </div>
+
+        <button id="nextBtn">
+            Next Question
+        </button>
+
+    </div>
+
+    </div>
+    <script src="questions.js"> </script>
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+body {
+
+    margin: 0;
+    padding: 20px;
+
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    background-image: url("images/stadium-background.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+}
+
+.quiz-container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+h1 {
+    margin-top: 25px;
+    font-size: 3rem;
+}
+
+#quiz-screen {
+    max-width: 700px;
+    margin: 0 auto;
+    display: none;
+
+}
+
+#answers {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+.answer-btn {
+    padding: 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.answer-btn:hover {
+    transform: translateY(-2px);
+}
+
+.correct {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.wrong {
+    background-color: #E53935;
+    color: white;
+}
+
+
+
+#score-display {
+
+    color: #0F172A;
+
+}
+
+#score-display,
+#question-number {
+
+    font-size: 1.1rem;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+}
+
+
+#nextBtn {
+    display: none;
+    padding: 15px 40px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #0F172A;
+    color: white;
+    margin: 20px auto;
+}
+
+#nextBtn:hover {
+
+    transform: translateY(-2px);
+
+}
+
+#timer {
+
+    font-size: 1.2rem;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    margin-bottom: 15px;
+
+}
