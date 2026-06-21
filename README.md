@@ -1,6 +1,5 @@
 # ⚽ Football Quiz App
 
-![Football Quiz Preview](images/quiz-preview.png)
 
 A responsive football-themed quiz application built using **HTML5**, **CSS3**, and **JavaScript**.
 
