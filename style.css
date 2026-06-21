@@ -1,20 +1,12 @@
 body {
-
     margin: 0;
     padding: 20px;
-
     font-family: Arial, sans-serif;
-
     min-height: 100vh;
-
     background-image: url("images/stadium-background.png");
-
     background-size: cover;
-
     background-position: center;
-
     background-repeat: no-repeat;
-
 }
 
 .quiz-container {
@@ -43,13 +35,9 @@ h1 {
 }
 
 #answers {
-
     display: flex;
-
     flex-direction: column;
-
     gap: 15px;
-
 }
 
 .answer-btn {
@@ -79,18 +67,13 @@ h1 {
 
 
 #score-display {
-
     color: #0F172A;
-
 }
 
 #score-display,
 #question-number {
-
     font-size: 1.1rem;
-
     font-weight: bold;
-
     margin-bottom: 10px;
 
 }

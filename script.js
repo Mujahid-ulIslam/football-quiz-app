@@ -16,6 +16,7 @@ const questionNumber = document.getElementById("question-number");
 
 const timer = document.getElementById("timer");
 
+//State variables
 let currentQuestion = 0;
 
 let score = 0;
@@ -24,6 +25,8 @@ let timeLeft = 15;
 
 let timerInterval;
 
+
+//Start Timer Function
 function startTimer() {
 
     clearInterval(timerInterval);
